@@ -13,22 +13,31 @@ const SkillItem = ({ data }: { data: ISkillListItem }) => {
       {data.items.length > 0 ? (
         <Row classNames="gap-4 mt-8 flex-wrap justify-center items-center">
           {data.items.map((skill, index) => {
+            if (!skill.icon) {
+              return (
+                <span
+                  key={`skill-item-${index}`}
+                  className="rounded-[var(--borderRadius)] border border-[var(--textColor50)] py-1.5 px-3 text-xs/6 font-normal text-[var(--textColor)]"
+                >
+                  {skill.title}
+                </span>
+              );
+            }
+
             return (
               <Column
                 key={`skill-item-${index}`}
                 classNames="items-center gap-1 text-[var(--textColor)]"
               >
-                {skill.icon ? (
-                  <Image
-                    src={`${getBasePath()}${skill.icon}`}
-                    alt={`logo-${skill.title}`}
-                    width={144}
-                    height={144}
-                    sizes="100%"
-                    loading="lazy"
-                    className="w-12 lg:w-14 h-auto aspect-square object-cover"
-                  />
-                ) : null}
+                <Image
+                  src={`${getBasePath()}${skill.icon}`}
+                  alt={`logo-${skill.title}`}
+                  width={144}
+                  height={144}
+                  sizes="100%"
+                  loading="lazy"
+                  className="w-12 lg:w-14 h-auto aspect-square object-cover"
+                />
 
                 <p className="text-xs/6 font-normal">{skill.title}</p>
               </Column>

@@ -33,6 +33,7 @@ export interface IEducationItem {
   endDate?: string;
   isCurrent: boolean;
   location: string;
+  gpa?: string;
 }
 
 export interface ICertificateItem {

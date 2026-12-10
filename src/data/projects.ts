@@ -2,74 +2,73 @@ import { IProjectItem, ProjectType, RepoType } from "@/types";
 
 const projects: IProjectItem[] = [
   {
-    id: "inventory-payment-management",
-    title: "Inventory & Payment Management System",
-    description:
-      "Enterprise web application for managing inventory, transactions, and financial operations with import/export capabilities. Features multi-company architecture with role-based access control and real-time notifications.",
-    icon: "/skills/react.svg",
-    repoType: RepoType.Private,
-    projectType: ProjectType.Personal,
-    tags: ["React 18", "TypeScript", "Redux Toolkit", "Socket.io", "Vite", "Tailwind CSS"],
-  },
-  {
-    id: "nextlogin",
-    title: "NextLogin",
-    description:
-      "Enterprise management platform with HRMS, CRM, and project management. Features include leave management, project tracking, real-time notifications, admin dashboard, analytics and reporting.",
-    icon: "/skills/react.svg",
-    repoType: RepoType.Private,
-    projectType: ProjectType.Personal,
-    tags: ["React", "Redux Toolkit", "Material-UI", "Socket.io", "Firebase Hosting"],
-  },
-  {
     id: "rentably",
     title: "Rentably",
     description:
-      "Peer-to-peer rental marketplace where users list items for rent and borrow from others. Built with Next.js, featuring a split payment system via Stripe, automated payouts, and real-time availability checks.",
+      "Peer-to-peer rental marketplace featuring Stripe/Stripe Connect split payments (50/50 pickup/return), automated payouts, availability checks, promo codes, and S3/CloudFront media delivery.",
     icon: "/skills/nextjs.png",
     repoType: RepoType.Private,
     projectType: ProjectType.Personal,
-    tags: ["Next.js 13", "TypeScript", "Tailwind CSS", "Redux Toolkit", "React Query", "Stripe"],
+    tags: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Drizzle ORM",
+      "MySQL",
+      "Stripe Connect",
+      "AWS S3/CloudFront",
+    ],
   },
   {
     id: "percentologist",
     title: "Percentologist",
     description:
-      "Comprehensive financial analytics and reporting platform for healthcare practices with QuickBooks integration, featuring role-based dashboards for admins and clients with benchmark reports.",
+      "Healthcare financial analytics and reporting platform with QuickBooks integration, role-based dashboards, and multi-library data visualizations.",
     icon: "/skills/react.svg",
     repoType: RepoType.Private,
     projectType: ProjectType.Personal,
-    tags: ["React 17", "Styled Components", "React Query", "Redux", "Bootstrap"],
+    tags: ["React 17", "Redux", "React Query", "styled-components"],
   },
   {
-    id: "klink",
-    title: "Klink",
+    id: "inventory-payment-management",
+    title: "Inventory & Payment Management System",
     description:
-      "Klink is a sleek application featuring a user-friendly interface, powered by a Firebase backend. It streamlines customer and employee data tracking, with a focus on managing leads.",
-    icon: "/skills/firebase.svg",
+      "Enterprise multi-company/branch platform covering stock variants, ledgers, account reconciliation, Excel import/export, and real-time WebSocket notifications.",
+    icon: "/skills/react.svg",
     repoType: RepoType.Private,
     projectType: ProjectType.Personal,
-    tags: ["React.js", "SCSS", "Firebase"],
+    tags: ["React 18", "TypeScript", "Vite", "Flowbite"],
+  },
+  {
+    id: "nextlogin",
+    title: "NextLogin",
+    description:
+      "Enterprise HRMS, CRM, and project management suite featuring payroll, leave/attendance tracking, calendars, drag-and-drop workflows, and reporting.",
+    icon: "/skills/react.svg",
+    repoType: RepoType.Private,
+    projectType: ProjectType.Personal,
+    tags: ["React", "Redux Toolkit", "MUI"],
   },
   {
     id: "biz-transact",
     title: "Biz Transact Support Frontend",
     description:
-      "A React-based admin dashboard for managing business transactions, including user management, sales records, Inventory, support tickets, and B2B operations.",
+      "B2B admin dashboard for managing transactions, user and inventory operations, support tickets, refunds, and business analytics.",
     icon: "/skills/react.svg",
     repoType: RepoType.Private,
     projectType: ProjectType.Personal,
-    tags: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Firebase"],
+    tags: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Flowbite"],
   },
   {
-    id: "e-commerce",
-    title: "E-commerce Website",
+    id: "klink",
+    title: "Klink",
     description:
-      "This website has a home, category, product details, cart, Wishlist, log in, signup, etc.",
-    icon: "/skills/nodejs.svg",
+      "Firebase-backed mobile-oriented lead, customer, and employee tracking application designed for streamlined daily operations.",
+    icon: "/skills/firebase.svg",
     repoType: RepoType.Private,
     projectType: ProjectType.Personal,
-    tags: ["ReactJS", "NodeJS", "Express JS", "MongoDB"],
+    tags: ["React.js", "SCSS", "Firebase"],
   },
 ];
+
 export default projects;

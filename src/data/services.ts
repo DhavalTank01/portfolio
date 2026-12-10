@@ -37,8 +37,8 @@ const services: IServiceItem[] = [
       "/skills/socket-io.png",
       "/skills/mongodb.svg",
     ],
-    shortDescription: "I integrate RESTful APIs and real-time backend services.",
-    description: "I seamlessly integrate robust backend services using REST APIs and WebSocket connections. With experience in Node.js, Express, Firebase, and real-time databases, I ensure your application handles data efficiently.",
+    shortDescription: "I integrate RESTful APIs, payments, and real-time services.",
+    description: "I seamlessly integrate backend services, Stripe/Stripe Connect split payments, NextAuth.js authentication, and WebSocket connections, ensuring reliable data flow and secure transactions.",
   },
   {
     id: 4,

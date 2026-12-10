@@ -13,6 +13,11 @@ const EducationItem = ({ data }: { data: IEducationItem }) => {
         <p className="text-[var(--textColorLight)] text-sm/6 font-normal">
           {data.location}
         </p>
+        {data.gpa ? (
+          <p className="text-[var(--primaryColor)] text-sm/6 font-medium mt-1">
+            {data.gpa}
+          </p>
+        ) : null}
       </Column>
     </Column>
   );

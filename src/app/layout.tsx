@@ -28,7 +28,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Dhaval Tank",
   description:
-    "Dhaval Tank is a proficient Software Engineer and Full Stack Developer from India, skilled in front-end and back-end development using modern tech stacks.",
+    "Dhaval Tank is a React.js and Next.js Developer with 2.5+ years of experience building scalable web applications, APIs, enterprise dashboards, and peer-to-peer marketplaces using TypeScript, Drizzle ORM, MySQL, and Stripe Connect.",
   robots: {
     index: true,
     follow: true,
@@ -72,8 +72,13 @@ export const metadata: Metadata = {
     "dhavaltank",
     "dhaval-tank",
     "tank dhaval",
+    "react developer",
+    "next.js developer",
+    "typescript developer",
+    "frontend developer",
     "full stack developer",
     "indian developer",
+    "ahmedabad developer",
     "dhavaltank github",
   ],
 };

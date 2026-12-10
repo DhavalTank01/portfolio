@@ -2,10 +2,10 @@ import { ISkillListItem, SkillLevel } from "@/types";
 
 const skills: ISkillListItem[] = [
   {
-    title: "Programming Languages",
+    title: "Languages & UI",
     items: [
       {
-        title: "JavaScript (ES6+)",
+        title: "JavaScript",
         level: SkillLevel.Expert,
         icon: "/skills/javascript.svg",
       },
@@ -15,154 +15,184 @@ const skills: ISkillListItem[] = [
         icon: "/skills/typescript.svg",
       },
       {
-        title: "HTML5",
+        title: "React.js",
         level: SkillLevel.Expert,
-        icon: "/skills/html.svg",
+        icon: "/skills/react.svg",
       },
-      {
-        title: "CSS3",
-        level: SkillLevel.Expert,
-        icon: "/skills/css.svg",
-      },
-    ],
-  },
-  {
-    title: "Frontend Development",
-    items: [
       {
         title: "Next.js",
         level: SkillLevel.Expert,
         icon: "/skills/nextjs.png",
       },
       {
-        title: "React.js",
+        title: "HTML",
         level: SkillLevel.Expert,
-        icon: "/skills/react.svg",
+        icon: "/skills/html.svg",
       },
+      {
+        title: "CSS",
+        level: SkillLevel.Expert,
+        icon: "/skills/css.svg",
+      },
+      {
+        title: "SCSS",
+        level: SkillLevel.Expert,
+        icon: "/skills/sass.svg",
+      },
+      {
+        title: "C++",
+        level: SkillLevel.Intermediate,
+        icon: "/skills/cpp.png",
+      },
+      {
+        title: "C",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "Tailwind CSS",
+        level: SkillLevel.Expert,
+      },
+      {
+        title: "Bootstrap",
+        level: SkillLevel.Intermediate,
+      },
+    ],
+  },
+  {
+    title: "State, Data & Libraries",
+    items: [
       {
         title: "Redux Toolkit",
         level: SkillLevel.Expert,
         icon: "/skills/redux.svg",
       },
       {
-        title: "Tailwind CSS",
+        title: "React Query",
         level: SkillLevel.Expert,
-        icon: "/skills/css.svg",
       },
       {
-        title: "Material UI",
+        title: "Drizzle ORM",
         level: SkillLevel.Expert,
-        icon: "/skills/react.svg",
+      },
+      {
+        title: "MUI",
+        level: SkillLevel.Expert,
       },
       {
         title: "React Bootstrap",
         level: SkillLevel.Intermediate,
-        icon: "/skills/react.svg",
+      },
+      {
+        title: "shadcn/ui",
+        level: SkillLevel.Expert,
+      },
+      {
+        title: "Flowbite",
+        level: SkillLevel.Expert,
+      },
+      {
+        title: "Recharts",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "ApexCharts",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "Chart.js",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "Victory",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "JWT",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "Resend",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "T3",
+        level: SkillLevel.Intermediate,
       },
     ],
   },
   {
-    title: "Backend Development",
+    title: "Databases & Backend",
     items: [
       {
-        title: "Node.js",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/nodejs.svg",
+        title: "MySQL",
+        level: SkillLevel.Expert,
+        icon: "/skills/mysql.svg",
       },
-      {
-        title: "Express.js",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/express.svg",
-      },
-      {
-        title: "Socket.io",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/socket-io.png",
-      },
-    ],
-  },
-  {
-    title: "Database Management",
-    items: [
       {
         title: "MongoDB",
         level: SkillLevel.Intermediate,
         icon: "/skills/mongodb.svg",
       },
       {
-        title: "PostgreSQL",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/postgresql.svg",
-      },
-      {
-        title: "MySQL",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/mysql.svg",
-      },
-      {
-        title: "Firebase",
+        title: "Firebase (Firestore, Auth, Storage)",
         level: SkillLevel.Expert,
         icon: "/skills/firebase.svg",
+      },
+      {
+        title: "Algolia Search",
+        level: SkillLevel.Intermediate,
+      },
+      {
+        title: "NextAuth.js (Google, Facebook, LinkedIn)",
+        level: SkillLevel.Intermediate,
       },
     ],
   },
   {
-    title: "DevOps & Tools",
+    title: "Payments & Cloud",
     items: [
       {
-        title: "AWS S3 / CloudFront",
+        title: "AWS S3",
         level: SkillLevel.Intermediate,
         icon: "/skills/aws.svg",
       },
       {
-        title: "Git",
-        level: SkillLevel.Expert,
-        icon: "/skills/git.svg",
+        title: "CloudFront",
+        level: SkillLevel.Intermediate,
+        icon: "/skills/aws.svg",
       },
       {
-        title: "GitHub",
+        title: "GitHub CI/CD",
         level: SkillLevel.Expert,
         icon: "/skills/github.svg",
       },
       {
-        title: "Docker",
-        level: SkillLevel.Beginner,
-        icon: "/skills/docker.png",
-      },
-    ],
-  },
-  {
-    title: "Miscellaneous",
-    items: [
-      {
         title: "Stripe",
+        level: SkillLevel.Expert,
+      },
+      {
+        title: "Stripe Connect",
+        level: SkillLevel.Expert,
+      },
+      {
+        title: "Google Maps API",
         level: SkillLevel.Intermediate,
-        icon: "/skills/redis.svg",
       },
       {
-        title: "Ubuntu",
-        level: SkillLevel.Intermediate,
-        icon: "/skills/ubuntu.png",
-      },
-    ],
-  },
-  {
-    title: "Nontechnical Skills",
-    items: [
-      {
-        title: "Problem Solving",
+        title: "Firebase Hosting",
         level: SkillLevel.Expert,
-        icon: "/images/logical-thinking.png",
       },
       {
-        title: "Collaboration",
+        title: "Vercel",
         level: SkillLevel.Expert,
-        icon: "/images/collaboration.png",
       },
       {
-        title: "Analytical Skills",
+        title: "Cursor",
         level: SkillLevel.Expert,
-        icon: "/images/analytical-skills.png",
+      },
+      {
+        title: "VS Code",
+        level: SkillLevel.Expert,
       },
     ],
   },

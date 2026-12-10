@@ -25,8 +25,15 @@ const HomeSection1 = ({ id }: Readonly<{ id: string }>) => {
               className="text-2xl/normal sm:text-3xl/normal md:text-5xl/normal lg:text-6xl/normal xl:text-7xl/normal dark:text-[var(--primaryColor)] text-[var(--primaryColor)] font-bold text-center"
             />
           </div>
-          <p className="text-sm/normal md:text-base/normal dark:text-[var(--textColorLight)] text-[var(--textColorLight)]">
-            NextJs & ReactJs Developer
+          <p className="text-sm/normal md:text-base/normal dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center mt-2">
+            ReactJS / Next.js Developer | Frontend &amp; Full-Stack Developer
+          </p>
+
+          <p className="text-xs/relaxed sm:text-sm/relaxed dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center max-w-2xl mt-4">
+            React and Next.js Developer with 2.5+ years of experience building
+            scalable web applications, APIs, enterprise dashboards, and
+            peer-to-peer marketplaces using TypeScript, Drizzle ORM, MySQL, and
+            Stripe Connect.
           </p>
 
           <div className="mt-8 flex justify-center">

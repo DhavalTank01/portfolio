@@ -2,29 +2,27 @@ import { IExperienceItem } from "@/types";
 
 const experiences: IExperienceItem[] = [
   {
-    designation: "Jr. React Js Developer",
+    designation: "Jr. ReactJs + NextJs Developer",
     company: "TechCompose Solutions Pvt. Ltd.",
-    startDate: "Jul 2023",
+    startDate: "Jul 2024",
     isCurrentJob: true,
-    location: "Ahmadabad, India",
+    location: "Ahmedabad, Gujarat, India (On-site)",
     description: [
-      "Building scalable web applications and enterprise platforms.",
-      "Developing HRMS, CRM, and Project Management systems with modern frontend technologies.",
-      "Creating responsive UI, managing application state, and integrating REST APIs.",
-      "Optimizing performance using React, Next.js, TypeScript, and modern UI frameworks.",
+      "Built scalable web applications and reusable UI components using React.js, Next.js, and Redux.",
+      "Integrated RESTful APIs and managed complex application state with modern frontend tooling.",
+      "Optimized application performance with Chrome DevTools and collaborated in Agile workflows using Git.",
     ],
   },
   {
-    designation: "React Js Intern",
+    designation: "ReactJs Intern",
     company: "TechCompose Solutions Pvt. Ltd.",
-    startDate: "Jan 2023",
-    endDate: "Jun 2023",
+    startDate: "Jan 2024",
+    endDate: "Jun 2024",
     isCurrentJob: false,
-    location: "Ahmadabad, India",
+    location: "Ahmedabad, Gujarat, India (On-site)",
     description: [
-      "Assisted in frontend development using React.js and modern JS libraries.",
-      "Worked on UI components and resolved bugs to improve application stability.",
-      "Collaborated with senior developers to learn industry standard best practices.",
+      "Developed and tested responsive React.js user interfaces.",
+      "Assisted with debugging, deployment, and UI performance improvements.",
     ],
   },
 ];
