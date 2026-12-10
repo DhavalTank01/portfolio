@@ -3,7 +3,7 @@ import {
   faLinkedin,
   faInstagram,
 } from "@fortawesome/free-brands-svg-icons";
-import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
 import Strings from "@/constants/strings";
 import type { ISocialLinkItem } from "@/types";
 
@@ -31,6 +31,12 @@ const socialLinks: ISocialLinkItem[] = [
     url: Strings.primaryEmailLink,
     icon: faEnvelope,
     text: Strings.primaryEmail,
+  },
+  {
+    name: Strings.phone,
+    url: Strings.phoneLink,
+    icon: faPhone,
+    text: Strings.phoneNumber,
   },
 ];
 

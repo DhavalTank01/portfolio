@@ -15,6 +15,10 @@ class Strings {
   static primaryEmailLink = "mailto:dhavaltank2001@gmail.com";
   static primaryEmail = "dhavaltank2001@gmail.com";
 
+  static phone = "Phone";
+  static phoneLink = "tel:+919904924102";
+  static phoneNumber = "+91 9904924102";
+
   static fullName = "Dhaval Tank";
   static shortName = "dhavaltank";
 }
