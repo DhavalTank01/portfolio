@@ -47,19 +47,26 @@ const HomeSection1 = ({ id }: Readonly<{ id: string }>) => {
           <Row classNames="mt-2 gap-2">
             {socialLinks.slice(0, 5).map((link, index) => {
               return (
-                <Link
-                  key={`social-link-${index}`}
-                  href={link.url}
-                  target="_blank"
-                  className="app__outlined_btn !rounded-full !p-2 lg:!p-3 !aspect-square !border-[var(--textColor)]"
-                  aria-label={`${link.name}`}
-                >
-                  <span className="text-base/6 text-[var(--whiteColor)]">
-                    {typeof link.icon === "string" ? null : (
-                      <FontAwesomeIcon icon={link.icon} />
-                    )}
+                <div key={`social-link-${index}`} className="relative group">
+                  <Link
+                    href={link.url}
+                    target="_blank"
+                    className="app__outlined_btn !rounded-full !p-2 lg:!p-3 !aspect-square !border-[var(--textColor)]"
+                    aria-label={`${link.name}`}
+                  >
+                    <span className="text-base/6 text-[var(--whiteColor)]">
+                      {typeof link.icon === "string" ? null : (
+                        <FontAwesomeIcon icon={link.icon} />
+                      )}
+                    </span>
+                  </Link>
+                  <span
+                    role="tooltip"
+                    className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 z-30 whitespace-nowrap rounded-md border border-[rgba(255,255,255,0.15)] bg-[var(--dialogColor)] px-2.5 py-1 text-xs font-medium text-[var(--textColor)] shadow-lg opacity-0 scale-95 transition-all duration-150 group-hover:opacity-100 group-hover:scale-100 group-focus-within:opacity-100 group-focus-within:scale-100"
+                  >
+                    {link.name}
                   </span>
-                </Link>
+                </div>
               );
             })}
           </Row>
