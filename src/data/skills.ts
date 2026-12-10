@@ -25,6 +25,16 @@ const skills: ISkillListItem[] = [
         icon: "/skills/nextjs.png",
       },
       {
+        title: "Tailwind CSS",
+        level: SkillLevel.Expert,
+        icon: "/skills/tailwindcss.svg",
+      },
+      {
+        title: "Bootstrap",
+        level: SkillLevel.Intermediate,
+        icon: "/skills/bootstrap.svg",
+      },
+      {
         title: "HTML",
         level: SkillLevel.Expert,
         icon: "/skills/html.svg",
@@ -47,14 +57,7 @@ const skills: ISkillListItem[] = [
       {
         title: "C",
         level: SkillLevel.Intermediate,
-      },
-      {
-        title: "Tailwind CSS",
-        level: SkillLevel.Expert,
-      },
-      {
-        title: "Bootstrap",
-        level: SkillLevel.Intermediate,
+        icon: "/skills/c.svg",
       },
     ],
   },
@@ -69,54 +72,67 @@ const skills: ISkillListItem[] = [
       {
         title: "React Query",
         level: SkillLevel.Expert,
+        icon: "/skills/react-query.svg",
       },
       {
         title: "Drizzle ORM",
         level: SkillLevel.Expert,
+        icon: "/skills/drizzle.svg",
       },
       {
         title: "MUI",
         level: SkillLevel.Expert,
+        icon: "/skills/mui.svg",
       },
       {
         title: "React Bootstrap",
         level: SkillLevel.Intermediate,
+        icon: "/skills/bootstrap.svg",
       },
       {
         title: "shadcn/ui",
         level: SkillLevel.Expert,
+        icon: "/skills/shadcn.svg",
       },
       {
         title: "Flowbite",
         level: SkillLevel.Expert,
+        icon: "/skills/flowbite.svg",
       },
       {
         title: "Recharts",
         level: SkillLevel.Intermediate,
+        icon: "/skills/recharts.svg",
       },
       {
         title: "ApexCharts",
         level: SkillLevel.Intermediate,
+        icon: "/skills/apexcharts.svg",
       },
       {
         title: "Chart.js",
         level: SkillLevel.Intermediate,
+        icon: "/skills/chartjs.svg",
       },
       {
         title: "Victory",
         level: SkillLevel.Intermediate,
+        icon: "/skills/victory.svg",
       },
       {
         title: "JWT",
         level: SkillLevel.Intermediate,
+        icon: "/skills/jwt.svg",
       },
       {
         title: "Resend",
         level: SkillLevel.Intermediate,
+        icon: "/skills/resend.svg",
       },
       {
         title: "T3",
         level: SkillLevel.Intermediate,
+        icon: "/skills/t3.svg",
       },
     ],
   },
@@ -141,16 +157,28 @@ const skills: ISkillListItem[] = [
       {
         title: "Algolia Search",
         level: SkillLevel.Intermediate,
+        icon: "/skills/algolia.svg",
       },
       {
         title: "NextAuth.js (Google, Facebook, LinkedIn)",
         level: SkillLevel.Intermediate,
+        icon: "/skills/nextauth.svg",
       },
     ],
   },
   {
     title: "Payments & Cloud",
     items: [
+      {
+        title: "Stripe",
+        level: SkillLevel.Expert,
+        icon: "/skills/stripe.svg",
+      },
+      {
+        title: "Stripe Connect",
+        level: SkillLevel.Expert,
+        icon: "/skills/stripe.svg",
+      },
       {
         title: "AWS S3",
         level: SkillLevel.Intermediate,
@@ -162,37 +190,34 @@ const skills: ISkillListItem[] = [
         icon: "/skills/aws.svg",
       },
       {
+        title: "Google Maps API",
+        level: SkillLevel.Intermediate,
+        icon: "/skills/google-maps.svg",
+      },
+      {
+        title: "Firebase Hosting",
+        level: SkillLevel.Expert,
+        icon: "/skills/firebase.svg",
+      },
+      {
+        title: "Vercel",
+        level: SkillLevel.Expert,
+        icon: "/skills/vercel.svg",
+      },
+      {
         title: "GitHub CI/CD",
         level: SkillLevel.Expert,
         icon: "/skills/github.svg",
       },
       {
-        title: "Stripe",
-        level: SkillLevel.Expert,
-      },
-      {
-        title: "Stripe Connect",
-        level: SkillLevel.Expert,
-      },
-      {
-        title: "Google Maps API",
-        level: SkillLevel.Intermediate,
-      },
-      {
-        title: "Firebase Hosting",
-        level: SkillLevel.Expert,
-      },
-      {
-        title: "Vercel",
-        level: SkillLevel.Expert,
-      },
-      {
         title: "Cursor",
         level: SkillLevel.Expert,
+        icon: "/skills/cursor.svg",
       },
       {
         title: "VS Code",
         level: SkillLevel.Expert,
+        icon: "/skills/vscode.svg",
       },
     ],
   },
